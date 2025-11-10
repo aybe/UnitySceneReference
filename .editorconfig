@@ -1,0 +1,10 @@
+
+[*]
+
+# ReSharper properties
+resharper_blank_lines_before_control_transfer_statements=1
+resharper_blank_lines_before_multiline_statements=1
+resharper_braces_for_ifelse=required
+resharper_csharp_max_line_length=177
+resharper_instance_members_qualify_declared_in=this_class
+resharper_place_accessorholder_attribute_on_same_line=false
